@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brew Heaven Café</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Cormorant+Garamond&family=DM+Sans&display=swap" rel="stylesheet">
+
+<!-- External CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-ring"></div>
+  <div class="loader-text">Brew Heaven</div>
+  <div class="loader-sub">@mysuru</div>
+</div>
+
+<!-- HEADER -->
+<header id="mainHeader">
+  <a href="#home" class="logo">Brew<span>Heaven</span></a>
+
+  <button class="menu-icon" onclick="toggleMenu()">☰</button>
+
+  <div class="nav-overlay" id="navOverlay" onclick="closeMenu()"></div>
+  <nav id="navMenu">
+    <a href="#home" onclick="closeMenu()">Home</a>
+    <a href="#story" onclick="closeMenu()">Our Story</a>
+    <a href="#gallery" onclick="closeMenu()">Gallery</a>
+    <a href="#menu" onclick="closeMenu()">Menu</a>
+    <a href="#booking" onclick="closeMenu()">Reserve</a>
+    <a href="#contact" onclick="closeMenu()">Contact</a>
+  </nav>
+
+  <div class="header-actions">
+    <button class="dark-toggle" onclick="toggleDark()">◑</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <img src="images/rfront1.jpg" class="slide active">
+  <img src="images/rfront2.jpg" class="slide">
+  <img src="images/nfront.jpg" class="slide">
+
+  <div class="hero-text">
+    <h2>Fresh Coffee Everyday</h2>
+    <p>Best cafe experience in town</p>
+     <div class="header__btns">
+          <button class="btn">Let's Eat</button>
+          <button class="btn">Book a Table</button>
+        </div>
+      </div>
+
+</div>
+
+</section>
+<section class="story-section">
+    <div class="story-text">
+ <h2>Our <em>Story</em></h2>
+<p>Over time, our café has grown into more than just a place to eat and drink. It has become a gathering spot for friends, families, students, and professionals who share laughter, ideas, and stories over a cup of coffee. The smiles of our customers and the connections made within these walls are what inspire us every day.
+
+We continue to focus on quality, creativity, and the joy of serving our community. Every cup we serve reflects our passion and commitment to making your experience special.
+
+Our story is still being written, and every customer who walks through our doors becomes a part of it. We invite you to sit down, relax, and enjoy a cup of coffee with us — because the best stories are always shared over coffee.</p>
+</div>
+<div class="story-image">
+<img src="images/rstory.jpg">
+</div>
+</section>
+
+<!-- COFFEE QUOTES -->
+<section class="quotes-section">
+  <div class="quote-slide active">
+    <div class="quote-inner">
+      <span class="quote-mark">"</span>
+      <h2>Coffee is a language in itself.</h2>
+      <div class="quote-author">— Anonymous</div>
+    </div>
+  </div>
+  <div class="quote-slide">
+    <div class="quote-inner">
+      <span class="quote-mark">"</span>
+      <h2>Life begins after coffee.</h2>
+      <div class="quote-author">— Anonymous</div>
+    </div>
+  </div>
+  <div class="quote-slide">
+    <div class="quote-inner">
+      <span class="quote-mark">"</span>
+      <h2>A cup of coffee shared with a friend is happiness.</h2>
+      <div class="quote-author">— Anonymous</div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="gallery-section">
+  <div class="section-header reveal">
+    <div class="section-tag">Moments brewed to perfection</div>
+    <h2>Our <em>Gallery</em></h2>
+  </div>
+
+  <div class="filter-bar" id="filterBar">
+    <div class="filter-pill" id="filterPill"></div>
+    <button class="active" onclick="filterGallery('all', this)">All</button>
+    <button onclick="filterGallery('cafe', this)">cafe</button>
+    <button onclick="filterGallery('coffee', this)">Coffee</button>
+    <button onclick="filterGallery('dessert', this)">Dessert</button>
+  </div>
+
+  <div class="gallery-grid" id="galleryGrid">
+    <div class="gallery-item-wrap cafe">
+      <img src="images/ncaf1.jpg" alt="Café" onclick="openLightbox(this.src)" onerror="this.parentElement.style.background='linear-gradient(135deg,#6b3a22,#c07840)'">
+    </div>
+    <div class="gallery-item-wrap cafe">
+      <img src="images/ncaf2.jpg" alt="Café" onclick="openLightbox(this.src)" onerror="this.parentElement.style.background='linear-gradient(135deg,#4a2512,#9a5830)'">
+    </div>
+    <div class="gallery-item-wrap cafe">
+      <img src="images/rcafe2.jpg" alt="Café" onclick="openLightbox(this.src)" onerror="this.parentElement.style.background='linear-gradient(135deg,#2c1a0e,#7a4020)'">
+    </div>
+    <div class="gallery-item-wrap cafe">
+      <img src="images/nstry.jpg" alt="Café" onclick="openLightbox(this.src)" onerror="this.parentElement.style.background='linear-gradient(135deg,#3e2010,#8a5028)'">
+    </div>
+    <div class="gallery-item-wrap coffee">
+      <img src="images/1773740597688.png" alt="Coffee" onclick="openLightbox(this.src)" onerror="this.parentElement.style.background='linear-gradient(135deg,#1a0a04,#6b3a22)'">
+    </div>
+    <div class="gallery-item-wrap coffee">
+      <img src="images/1773740507422.png" alt="Coffee" onclick="openLightbox(this.src)" onerror="this.parentElement.style.background='linear-gradient(135deg,#2a1008,#8a4a20)'">
+    </div>
+    <div class="gallery-item-wrap coffee">
+      <img src="images/1773740944043.png" alt="Coffee" onclick="openLightbox(this.src)" onerror="this.parentElement.style.background='linear-gradient(135deg,#120806,#5a3018)'">
+    </div>
+    <div class="gallery-item-wrap coffee">
+      <img src="images/1773740774887.png" alt="Coffee" onclick="openLightbox(this.src)" onerror="this.parentElement.style.background='linear-gradient(135deg,#0e0604,#482e14)'">
+    </div>
+    <div class="gallery-item-wrap dessert">
+      <img src="images/1773740269080.png" alt="Dessert" onclick="openLightbox(this.src)" onerror="this.parentElement.style.background='linear-gradient(135deg,#3a1e0a,#c07840)'">
+    </div>
+    <div class="gallery-item-wrap dessert">
+      <img src="images/1773739810702.png" alt="Dessert" onclick="openLightbox(this.src)" onerror="this.parentElement.style.background='linear-gradient(135deg,#2c1a0e,#a06030)'">
+    </div>
+    <div class="gallery-item-wrap dessert">
+      <img src="images/1773739952491.png" alt="Dessert" onclick="openLightbox(this.src)" onerror="this.parentElement.style.background='linear-gradient(135deg,#4a2c10,#d4a055)'">
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+<!-- MENU -->
+<section id="menu" class="menu-section">
+  <div class="menu-header-row reveal">
+    <div>
+      <div class="section-tag" style="color:var(--gold)">Culinary Craft</div>
+      <h2 style="font-family:var(--font-display);font-size:clamp(36px,5vw,56px);color:var(--cream);margin-top:12px">Popular <em style="color:var(--gold);font-style:italic">Menu</em></h2>
+    </div>
+    <a href="#" class="menu-view-all">View Full Menu →</a>
+  </div>
+
+  <div class="menu-grid">
+    <div class="menu-card reveal">
+      <div class="menu-card-image">
+        <img src="images/ncoffe1.jpg" alt="Iced-Coffe" onerror="this.style.display='none'">
+        <div class="menu-card-badge">Chef's Pick</div>
+      </div>
+      <div class="menu-card-content">
+        <h4>Mocha</h4>
+        <div class="menu-card-footer">
+          <span class="menu-price">rs.400</span>
+          
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card reveal" style="transition-delay:0.1s">
+      <div class="menu-card-image">
+        <img src="images/ncake1.jpg" alt="Chocolate Croissant" onerror="this.style.display='none'">
+        <div class="menu-card-badge">Popular</div>
+      </div>
+      <div class="menu-card-content">
+        <h4>Pastry Cream Puff</h4>
+        <div class="menu-card-footer">
+          <span class="menu-price">rs324</span>
+          
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card reveal" style="transition-delay:0.2s">
+      <div class="menu-card-image">
+        <img src="images/ncold.jpg" alt="Chocolate Fudge" onerror="this.style.display='none'">
+      </div>
+      <div class="menu-card-content">
+        <h4>Iced Coffee</h4>
+        <div class="menu-card-footer">
+          <span class="menu-price">rs.230</span>
+         
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card reveal" style="transition-delay:0.3s">
+      <div class="menu-card-image">
+        <img src="images/ncake2.jpg" alt="Chocolate Mousse" onerror="this.style.display='none'">
+        <div class="menu-card-badge">New</div>
+      </div>
+      <div class="menu-card-content">
+        <h4>Triple Layer Chocolate Mousse</h4>
+        <div class="menu-card-footer">
+          <span class="menu-price">rs.329</span>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking" class="book-section">
+  <div class="book-inner reveal">
+    <div class="section-tag">Reservations</div>
+    <h2>Book a <em>Table</em></h2>
+
+    <form onsubmit="bookTable(event)">
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" placeholder="John" required>
+        </div>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" placeholder="Doe" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Date</label>
+          <input type="date" required>
+        </div>
+        <div class="form-group">
+          <label>Guests</label>
+          <select>
+            <option>1 Person</option>
+            <option>2 People</option>
+            <option>3 People</option>
+            <option>4+ People</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Time</label>
+          <input type="time">
+        </div>
+        <div class="form-group">
+          <label>Phone</label>
+          <input type="tel" placeholder="+91 98765 43210">
+        </div>
+      </div>
+      <div class="form-submit">
+        <button type="submit" class="btn-primary">Confirm Reservation →</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact-section">
+  <div class="section-tag" style="justify-content:center">Find Us</div>
+  <h2>Visit <em>Us</em></h2>
+  <div class="contact-address">📍Mysuru</div>
+  <div class="map-wrap">
+    <h3>Brew Heaven</h3>
+    <p>Email:brewa@heaven.com</p>
+    <p>Phone:+91 9876543210</p>
+    <p>Location:India</p>
+    <p calss="contact-qoute">"Thank you for visiting--We hope to serve you again soon"</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <a href="#home" class="logo">Brew<span>Haven</span></a>
+  <div class="footer-links">
+    <a href="#story">Story</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#menu">Menu</a>
+    <a href="#booking">Reserve</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="footer-copy">© 2026 Brew Haven Café · All rights reserved</div>
+</footer>
+
+
+
+
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>
